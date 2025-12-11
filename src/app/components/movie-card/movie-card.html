@@ -1,0 +1,72 @@
+<!-- @if(movie){
+    <div class="movie-container">
+        <div>
+            <img [src]="`https://image.tmdb.org/t/p/w500/${movie.poster_path}`">
+        </div>
+        <div class="details">
+            <h1>
+                {{movie.title}}
+            </h1>
+            <button (click)="addToWishList(movie)"
+            [disabled]="buttonDisabled">Add to my wishlist</button>
+            <p>
+                <span>Original title</span>{{movie.original_title}}<br />
+                <span>Original language</span>{{movie.original_language}}<br />
+                <span>Release date</span>{{movie.release_date|date:'fullDate'}}<br />
+            </p>
+            <p><span>Overview</span><br />{{movie.overview}}</p>
+        </div>
+    </div>
+} -->
+
+@if(movie) {
+    <div class="movie-container">
+
+        <!-- Poster -->
+        <div class="poster">
+            <img [src]="'https://image.tmdb.org/t/p/w500/' + movie.poster_path" alt="{{movie.title}}">
+        </div>
+
+        <!-- Détails -->
+        <div class="details">
+            <h1 class="movie-title">
+                {{movie.title}}
+            </h1>
+
+            <!-- <button (click)="addToWishList(movie)" [disabled]="buttonDisabled">
+                Add to my wishlist
+            </button>
+
+            <button (click)="addToWatchLater(movie)" [disabled]="buttonDisabled">
+                Watch later
+            </button> -->
+            <div class="buttons">
+                <button 
+                (click)="addToWishList(movie)" 
+                [disabled]="buttonStates[movie.id]?.wishList">
+                Add to my wishlist
+            </button>
+
+            <button 
+                (click)="addToWatchLater(movie)" 
+                [disabled]="buttonStates[movie.id]?.watchLater">
+                Watch later
+            </button>
+
+            </div>
+            
+
+            <div class="info">
+                <p><span>Original title:</span> {{movie.original_title}}</p>
+                <p><span>Original language:</span> {{movie.original_language}}</p>
+                <p><span>Release date:</span> {{movie.release_date | date:'fullDate'}}</p>
+            </div>
+
+            <div class="overview">
+                <h2>Overview</h2>
+                <p>{{movie.overview}}</p>
+            </div>
+        </div>
+        
+    </div>
+}

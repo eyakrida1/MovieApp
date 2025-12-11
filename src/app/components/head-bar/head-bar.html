@@ -1,0 +1,10 @@
+<div class="head-container">
+<h1>
+    Movie App
+</h1>
+<div class="buttons">
+<button (click)="navigateToWishList()"> <fa-icon [icon]="faHeart" [ngStyle]="setHeartStyle()"></fa-icon>Wish List#{{movieService.wishList.length}}</button>
+    <button (click)="navigateToWatchLater()"> Warch Later#{{movieService.watchLater.length}}</button>
+</div>
+    
+</div>

@@ -1,0 +1,84 @@
+/* .search-container {
+    display: flex;
+    padding: 20px 60px;
+    background-color: black;
+    justify-content: right;
+    height: 80px;
+}
+
+.search{
+    padding: 10px;
+    width: 280px;
+    background-color: #FEC606;
+    border-radius: 10px ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+input{
+    all:unset;
+    flex-grow: 1;
+    width: 80px;
+}
+
+button{
+    border-radius: 50px;
+
+    border: none;
+    color:black ;
+    background-color:#FEC606; 
+    cursor:pointer;
+
+} */
+
+.search-container {
+    display: flex;
+    padding: 20px 60px;
+    background-color: black;
+    justify-content: flex-end;
+    height: 80px;
+}
+
+/* Boîte entière */
+.search {
+    padding: 10px 15px;
+    width: 300px;
+    background-color: black;  
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    border: 2px solid #FEC606; /* Bordure dorée */
+    box-shadow: 0 0 10px rgba(254, 198, 6, 0.5); /* Glow doré */
+}
+
+/* Le champ */
+.search input {
+    all: unset;
+    flex-grow: 1;
+    font-size: 16px;
+    color: #FEC606;
+}
+
+/* Placeholder doré un peu plus clair */
+.search input::placeholder {
+    color: rgba(254, 198, 6, 0.8);
+}
+
+/* Bouton */
+.search button {
+    border: none;
+    cursor: pointer;
+    background: none;
+    color: #FEC606;
+    font-size: 18px;
+    padding: 5px;
+    border-radius: 50%;
+    transition: 0.2s ease;
+}
+
+/* Effet hover bouton */
+.search button:hover {
+    text-shadow: 0 0 8px #FEC606;
+}

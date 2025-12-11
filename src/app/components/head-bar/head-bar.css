@@ -1,0 +1,45 @@
+.head-container{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #FEC606;
+    align-items: center;
+    height: 170px;
+    
+}
+
+.buttons{
+    width: 370px;
+
+    display: flex;
+    justify-content: space-around;
+}
+
+h1{
+    margin-left: 400px;
+    font-family: "Sekuya", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 70px;
+    text-shadow:
+  1px 1px 2px grey,
+  0 0 1em black,
+  0 0 0.2em black;
+  color: black;
+}
+
+button {
+    height: fit-content;
+    padding: 5px 20px;
+    background-color: black;
+    color: #FEC606;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    position:relative
+}
+
+fa-icon{
+    color: #FEC606;
+    margin-right: 4px;
+} 
